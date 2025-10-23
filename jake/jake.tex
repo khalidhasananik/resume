@@ -1,0 +1,125 @@
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[margin=1in]{geometry} % ← Balanced margins
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\LARGE \scshape Khalid Hasan -- Software Engineer} \\ \vspace{1pt}
+    \small +880-1640577943 $|$ \href{mailto:khalidhasananik001@gmail.com}{\underline{khalidhasananik001@gmail.com}} $|$
+    \href{https://linkedin.com/in/khalidhasananik}{\underline{linkedin.com/in/khalidhasananik}} $|$
+    \href{https://github.com/khalidhasananik}{\underline{github.com/khalidhasananik}}
+\end{center}
+
+\section{Summary}
+Recent university graduate with a Bachelor of Science in Computer Science and Engineering. Through academic training and hands-on project experience, I have developed strong analytical and problem-solving skills. I am eager to join a dynamic company where I can apply my technical expertise and continue to grow as a software engineer.
+
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{North South University}{Dhaka, Bangladesh}
+{B.Sc. in Computer Science and Engineering (CGPA: 3.34/4.0)}{2021 -- 2024}
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Development Intern}{Sep 2024 -- Dec 2024}
+{Ahsan Technologies Ltd.}{Dhaka, Bangladesh}
+\resumeItemListStart
+\resumeItem{Assisted in developing and maintaining web applications.}
+\resumeItem{Worked on backend database management and optimization.}
+\resumeItem{Participated in code reviews and debugging sessions.}
+\resumeItem{Collaborated with senior developers to implement new features and fix bugs.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{Real-Time Soil Analysis and Predictive Analytics} $|$ \emph{Machine Learning, Sensor Integration, API}}{}
+\resumeItemListStart
+\resumeItem{Developed a machine learning model with \textbf{90\% accuracy} for crop yield prediction.}
+\resumeItem{Handled a large dataset efficiently for smooth data ingestion and processing.}
+\resumeItem{Integrated a \textbf{7-in-1 soil sensor} for real-time soil analysis.}
+\resumeItem{Built an \textbf{API-driven} system for data retrieval and insights.}
+\resumeItem{Project hosted on \href{https://huggingface.co/spaces/khalidhasananik/CSE499}{\underline{Hugging Face}}.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{Dengue Cases Prediction} $|$ \emph{Machine Learning, Data Preprocessing}}{}
+\resumeItemListStart
+\resumeItem{Designed a ML model to forecast dengue outbreaks using weather and historical data.}
+\resumeItem{Performed extensive data preprocessing and cleaning.}
+\resumeItem{Enhanced model pipeline, improving efficiency by \textbf{15\%}.}
+\resumeItem{See the project on \href{https://github.com/khalidhasananik/CSE445-Project}{\underline{GitHub}}.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+          \textbf{Languages}{: Python, C++, JavaScript, SQL, Bash Scripting} \\
+          \textbf{Web Technologies}{: HTML, CSS, JavaScript, ReactJS, Node.js} \\
+          \textbf{ML/DL Tools}{: Scikit-learn, Keras, Pandas, NumPy, PyTorch, TensorFlow, Huggingface} \\
+          \textbf{Other Skills}{: Strong analytical and problem-solving skills, Adaptability}
+          }}
+\end{itemize}
+
+\end{document}
